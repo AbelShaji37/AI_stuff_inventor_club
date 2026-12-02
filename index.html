@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily News Editions | Browse Stories | Meridian</title>
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('meridian-theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (saved === 'dark' || (!saved && prefersDark)) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Top Navigation Bar (No Sign-in / Sign-up) -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-left">
+        <button id="mobileMenuBtn" class="mobile-menu-btn" type="button" aria-label="Open navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+
+        <a href="#top" class="brand-logo" id="brandResetLink" aria-label="Meridian News Home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
+              <circle cx="16" cy="16" r="15" fill="#F3563F" />
+              <circle cx="16" cy="16" r="9.5" fill="#FFFFFF" />
+              <circle cx="16" cy="16" r="5" fill="#F3563F" />
+              <path d="M16 1 A15 15 0 0 1 31 16 L24 16 A8 8 0 0 0 16 8 Z" fill="#FF846F" opacity="0.55" />
+            </svg>
+          </span>
+          <span class="brand-wordmark">meridian</span>
+        </a>
+
+        <div class="search-box" role="search">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8" />
+            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+          </svg>
+          <input
+            id="searchInput"
+            type="search"
+            placeholder="Find reporters, desks, and news"
+            aria-label="Find reporters, desks, and news"
+            autocomplete="off"
+          />
+          <button id="clearSearchBtn" class="clear-search-btn hidden" type="button" aria-label="Clear search">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="header-right">
+        <nav class="main-nav" aria-label="Primary sections">
+          <button type="button" class="nav-link active" data-topic-shortcut="All">Read</button>
+          <button type="button" class="nav-link" data-topic-shortcut="World">World</button>
+          <button type="button" class="nav-link" data-topic-shortcut="Technology">Tech &amp; AI</button>
+          <button type="button" class="nav-link" data-topic-shortcut="Markets">Markets</button>
+          <button type="button" class="nav-link" data-topic-shortcut="Climate">Climate</button>
+        </nav>
+
+        <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">
+          <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+          <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+          <span class="theme-label">Dark</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Compact / Mobile Drawer -->
+    <div id="mobileDrawer" class="mobile-drawer hidden" aria-label="Mobile navigation">
+      <button type="button" class="mobile-nav-item" data-topic-shortcut="All">All News Editions</button>
+      <button type="button" class="mobile-nav-item" data-topic-shortcut="World">World</button>
+      <button type="button" class="mobile-nav-item" data-topic-shortcut="Technology">Tech &amp; AI</button>
+      <button type="button" class="mobile-nav-item" data-topic-shortcut="Markets">Markets</button>
+      <button type="button" class="mobile-nav-item" data-topic-shortcut="Climate">Climate</button>
+      <button type="button" class="mobile-nav-item" data-topic-shortcut="Science">Science</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Lavender-to-Canvas Gradient Hero -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-top-row">
+          <nav class="breadcrumbs" aria-label="Breadcrumb">
+            <a href="#top" data-topic-shortcut="All">Home</a>
+            <span class="crumb-sep" aria-hidden="true">/</span>
+            <a href="#exploreSection" data-topic-shortcut="All">Read</a>
+            <span class="crumb-sep" aria-hidden="true">/</span>
+            <a href="#exploreSection" data-topic-shortcut="All">News</a>
+            <span class="crumb-sep" aria-hidden="true">/</span>
+            <span class="crumb-current" id="heroBreadcrumbCurrent">Daily editions</span>
+          </nav>
+
+          <div class="edition-pill" title="Edition &amp; Date">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" />
+              <line x1="2" y1="12" x2="22" y2="12" />
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+            </svg>
+            <span>Global Edition · Nov 25, 2026</span>
+          </div>
+        </div>
+
+        <div class="hero-main-row">
+          <div class="hero-copy">
+            <h1 class="hero-title" id="heroTitle">Daily news editions</h1>
+            <p class="hero-subtitle">
+              Explore the latest breaking dispatches, deep-dive investigations, and daily desk editions – curated from global bureaus and ready to read in full.
+            </p>
+          </div>
+
+          <div class="hero-stat-badge" aria-live="polite">
+            <span class="hero-stat-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+              </svg>
+            </span>
+            <span><strong id="heroStoryCount">66</strong> Stories</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 1: Trending Now Carousel -->
+    <section class="section-block" aria-labelledby="trendingHeading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="trendingHeading" class="section-title">Trending now</h2>
+          <div class="carousel-controls">
+            <button class="carousel-btn" type="button" data-carousel-prev="trendingCarousel" aria-label="Previous trending stories" disabled>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="15 18 9 12 15 6" />
+              </svg>
+            </button>
+            <button class="carousel-btn" type="button" data-carousel-next="trendingCarousel" aria-label="Next trending stories">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="9 18 15 12 9 6" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="carousel-wrapper">
+          <div id="trendingCarousel" class="cards-carousel"></div>
+          <div class="carousel-fade-right" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Top Picks Horizontal Strip (2 rows x 4 cols) -->
+    <section class="section-block" aria-labelledby="topPicksHeading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="topPicksHeading" class="section-title">Top picks from the newsroom</h2>
+        </div>
+        <div id="topPicksGrid" class="top-picks-grid"></div>
+      </div>
+    </section>
+
+    <!-- Section 3: Latest Dispatches Carousel -->
+    <section class="section-block" aria-labelledby="latestHeading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="latestHeading" class="section-title">Recently filed</h2>
+          <div class="carousel-controls">
+            <button class="carousel-btn" type="button" data-carousel-prev="latestCarousel" aria-label="Previous recent stories" disabled>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="15 18 9 12 15 6" />
+              </svg>
+            </button>
+            <button class="carousel-btn" type="button" data-carousel-next="latestCarousel" aria-label="Next recent stories">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="9 18 15 12 9 6" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="carousel-wrapper">
+          <div id="latestCarousel" class="cards-carousel"></div>
+          <div class="carousel-fade-right" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Main Explore Catalog Grid + Pagination -->
+    <section id="exploreSection" class="section-block" aria-labelledby="exploreHeading">
+      <div class="container">
+        <div class="section-header explore-header">
+          <div class="explore-title-wrap">
+            <h2 id="exploreHeading" class="section-title">Explore news stories</h2>
+            <div id="activeFilterBar" class="active-filter-bar hidden">
+              <span id="activeFilterLabel" class="active-filter-chip"></span>
+              <button id="resetFiltersBtn" type="button" class="reset-filter-btn">Show all</button>
+            </div>
+          </div>
+          <span id="exploreResultMeta" class="explore-result-meta"></span>
+        </div>
+
+        <div id="exploreGrid" class="explore-grid"></div>
+        <div id="emptyState" class="empty-state hidden">
+          <p class="empty-title">No matching stories found.</p>
+          <p class="empty-subtitle">Try clearing your search or choosing another topic below.</p>
+          <button id="emptyResetBtn" type="button" class="reset-filter-btn">Reset filters</button>
+        </div>
+
+        <nav id="pagination" class="pagination" aria-label="Explore news pagination"></nav>
+      </div>
+    </section>
+
+    <!-- Section 5: Top Desk & Journalist Picks (6 bordered cards) -->
+    <section class="section-block" aria-labelledby="desksHeading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="desksHeading" class="section-title">Top desk &amp; journalist picks</h2>
+        </div>
+        <div id="desksGrid" class="desks-grid"></div>
+      </div>
+    </section>
+
+    <!-- Section 6: Read News in Other Formats Callout -->
+    <section class="section-block" aria-labelledby="formatsHeading">
+      <div class="container">
+        <div class="formats-callout">
+          <h2 id="formatsHeading" class="section-title">Read news in other formats</h2>
+          <div class="formats-actions">
+            <button type="button" class="format-btn" data-format="newsletter">
+              <span>Morning newsletter</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </button>
+            <button type="button" class="format-btn" data-format="audio">
+              <span>Audio briefings</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: Explore More Topics Pill Cloud -->
+    <section class="section-block section-topics" aria-labelledby="topicsHeading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="topicsHeading" class="section-title">Explore more topics</h2>
+        </div>
+        <div id="topicsCloud" class="topics-cloud"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Crisp Footer (No Auth Links) -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand-col">
+          <a href="#top" class="footer-mark-link" aria-label="Meridian Home">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+              <circle cx="16" cy="16" r="15" fill="#F3563F" />
+              <circle cx="16" cy="16" r="9.5" fill="#FFFFFF" />
+              <circle cx="16" cy="16" r="5" fill="#F3563F" />
+            </svg>
+          </a>
+          <p class="footer-legal-entity">
+            Meridian Independent Press<br />
+            Newsroom Bureau · Global Digital Edition<br />
+            Updated continuously · All stories fictionalized
+          </p>
+          <h3 class="footer-tagline">Report clearly, read everywhere.</h3>
+          <p class="footer-desc">
+            Meridian brings together daily journalism, investigative dossiers, and specialized desk briefings in a distraction-free editorial format.
+          </p>
+        </div>
+
+        <div class="footer-links-grid">
+          <div class="footer-col">
+            <h3>Newsroom</h3>
+            <ul>
+              <li><a href="#top">About Meridian</a></li>
+              <li><a href="#desksHeading">Bureaus &amp; Desks</a></li>
+              <li><a href="#exploreSection">Corrections Log</a></li>
+              <li><a href="#exploreSection">Editorial Standards</a></li>
+              <li><a href="#topicsHeading">News Tips</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Formats</h3>
+            <ul>
+              <li><a href="#trendingHeading">Daily Editions</a></li>
+              <li><a href="#topPicksHeading">Investigative</a></li>
+              <li><a href="#formatsHeading" data-format-link="newsletter">Morning Briefing</a></li>
+              <li><a href="#formatsHeading" data-format-link="audio">Audio Dispatches</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Resources</h3>
+            <ul>
+              <li><a href="#topicsHeading">Topic Directory</a></li>
+              <li><a href="#exploreSection">Archive Index</a></li>
+              <li><a href="#top">RSS Feeds</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-legal-links">
+          <a href="#top">Terms</a>
+          <a href="#top">Privacy</a>
+          <a href="#top">Editorial Ethics</a>
+          <a href="#top">Corrections</a>
+          <a href="#top">Accessibility</a>
+          <a href="#top">Open Press Charter</a>
+        </div>
+
+        <div class="footer-socials" aria-label="Social links">
+          <a href="#top" class="social-circle" aria-label="X / Twitter">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="#top" class="social-circle" aria-label="LinkedIn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M6.94 5a2 2 0 1 1-4-.002 2 2 0 0 1 4 .002zM7 8.48H3V21h4V8.48zm6.32 0H9.34V21h3.94v-6.57c0-3.66 4.77-4 4.77 0V21H22v-7.93c0-6.17-7.06-5.94-8.72-2.91l.04-1.68z"/></svg>
+          </a>
+          <a href="#top" class="social-circle" aria-label="Instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+          </a>
+          <a href="#top" class="social-circle" aria-label="YouTube">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.75 15.5v-7l6.25 3.5-6.25 3.5z"/></svg>
+          </a>
+          <a href="#top" class="social-circle" aria-label="RSS Feed">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1.5" fill="currentColor"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Article Reader Modal -->
+  <div id="articleModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modalHeadline">
+    <div class="modal-dialog">
+      <button id="closeArticleModal" class="modal-close-btn" type="button" aria-label="Close article">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+      <div class="modal-article-layout">
+        <div id="modalCoverSlot" class="modal-cover-slot"></div>
+        <div class="modal-article-body">
+          <div class="modal-meta-top">
+            <span id="modalTopicPill" class="modal-topic-pill"></span>
+            <span id="modalDate" class="modal-date"></span>
+            <span id="modalReadTime" class="modal-read-time"></span>
+          </div>
+          <h2 id="modalHeadline" class="modal-headline"></h2>
+          <p id="modalByline" class="modal-byline"></p>
+          <div id="modalContent" class="modal-story-copy"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Other Formats Preview Modal -->
+  <div id="formatModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="formatModalTitle">
+    <div class="modal-dialog modal-dialog-compact">
+      <button id="closeFormatModal" class="modal-close-btn" type="button" aria-label="Close preview">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+      <span id="formatModalBadge" class="modal-topic-pill"></span>
+      <h2 id="formatModalTitle" class="modal-headline"></h2>
+      <p id="formatModalSubtitle" class="modal-byline"></p>
+      <div id="formatModalBody" class="format-preview-body"></div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

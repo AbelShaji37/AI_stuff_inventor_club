@@ -1,0 +1,18 @@
+{
+  "name": "meridian-news",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Meridian News digital editions with Cloudflare Workers + D1 backend",
+  "scripts": {
+    "dev": "wrangler dev",
+    "build": "tsc --noEmit",
+    "deploy": "wrangler deploy",
+    "types": "wrangler types",
+    "db:migrate:local": "wrangler d1 migrations apply meridian-news-db --local",
+    "db:migrate:remote": "wrangler d1 migrations apply meridian-news-db --remote"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.0",
+    "wrangler": "^4.0.0"
+  }
+}

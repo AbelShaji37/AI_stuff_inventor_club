@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us | Meridian News</title>
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('meridian-theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (saved === 'dark' || (!saved && prefersDark)) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="about">
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-left">
+        <button id="mobileMenuBtn" class="mobile-menu-btn" type="button" aria-label="Open navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+
+        <a href="index.html" class="brand-logo" aria-label="Meridian News Home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
+              <circle cx="16" cy="16" r="15" fill="#E03C26" />
+              <circle cx="16" cy="16" r="9.5" fill="#FFFFFF" />
+              <circle cx="16" cy="16" r="5" fill="#E03C26" />
+              <path d="M16 1 A15 15 0 0 1 31 16 L24 16 A8 8 0 0 0 16 8 Z" fill="#FF846F" opacity="0.6" />
+            </svg>
+          </span>
+          <span class="brand-wordmark">meridian</span>
+        </a>
+
+        <div class="search-box" role="search">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8" />
+            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+          </svg>
+          <input id="searchInput" type="search" placeholder="Search stories (press Enter)" aria-label="Search stories and press Enter" autocomplete="off" />
+          <button id="clearSearchBtn" class="clear-search-btn hidden" type="button" aria-label="Clear search">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="header-right">
+        <nav class="main-nav" aria-label="Primary sections">
+          <a href="index.html" class="nav-link">Read</a>
+          <a href="world.html" class="nav-link">World</a>
+          <a href="tech-ai.html" class="nav-link">Tech &amp; AI</a>
+          <a href="markets.html" class="nav-link">Markets</a>
+          <a href="climate.html" class="nav-link">Climate</a>
+          <a href="about.html" class="nav-link active" aria-current="page">About Us</a>
+        </nav>
+
+        <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">
+          <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+          <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+          <span class="theme-label">Dark</span>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileDrawer" class="mobile-drawer hidden" aria-label="Mobile navigation">
+      <a href="index.html" class="mobile-nav-item">All News Editions</a>
+      <a href="world.html" class="mobile-nav-item">World</a>
+      <a href="tech-ai.html" class="mobile-nav-item">Tech &amp; AI</a>
+      <a href="markets.html" class="mobile-nav-item">Markets</a>
+      <a href="climate.html" class="mobile-nav-item">Climate</a>
+      <a href="about.html" class="mobile-nav-item active" aria-current="page">About Us</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-top-row">
+          <nav class="breadcrumbs" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <span class="crumb-sep" aria-hidden="true">/</span>
+            <span class="crumb-current">About Us</span>
+          </nav>
+
+          <div class="edition-pill">
+            <span>Est. 2019 · Independent Newsroom</span>
+          </div>
+        </div>
+
+        <div class="hero-main-row">
+          <div class="hero-copy">
+            <h1 class="hero-title">About Meridian</h1>
+            <p class="hero-subtitle">
+              Independent dispatches, curious beat reporters, and an alarming amount of cardamom espresso—covering infrastructure, science, and civic life without paywalls.
+            </p>
+          </div>
+
+          <div class="hero-stat-badge">
+            <span class="hero-stat-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10" />
+                <line x1="2" y1="12" x2="22" y2="12" />
+              </svg>
+            </span>
+            <span><strong>4</strong> Global Bureaus</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsroom Numbers -->
+    <section class="section-block" aria-labelledby="statsHeading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="statsHeading" class="section-title">Newsroom by the numbers</h2>
+        </div>
+        <div id="aboutStatsGrid" class="about-stats-grid"></div>
+      </div>
+    </section>
+
+    <!-- Story & Random Newsroom Trivia -->
+    <section id="trivia" class="section-block" aria-labelledby="storyHeading">
+      <div class="container">
+        <div class="about-story-grid">
+          <article id="charter" class="about-panel">
+            <h2 id="storyHeading" class="section-title" style="margin-bottom: 14px;">Who we are &amp; why we exist</h2>
+            <p>
+              Meridian started in late 2019 in a converted bicycle workshop above a sourdough bakery in Zurich. Three infrastructure reporters wanted a place to publish clear, deeply documented stories about power grids, municipal transit, open-source software, and public health—topics that rarely fit into sensational 30-second clips.
+            </p>
+            <p>
+              Today our reporters file from trains, harbor tugs, research labs, and city council basements across four continents. Every edition is completely open to read, free of sign-up gates, and built with high-contrast typography so anyone can read comfortably day or night.
+            </p>
+          </article>
+
+          <aside class="about-panel about-panel-callout" aria-labelledby="triviaHeading">
+            <span class="bureau-tag">Random Newsroom Info</span>
+            <h3 id="triviaHeading">Did you know?</h3>
+            <p id="triviaFactText" class="trivia-fact-text"></p>
+            <button id="nextTriviaBtn" type="button" class="trivia-btn">
+              <span>Show another random fact</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="23 4 23 10 17 10" />
+                <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10" />
+              </svg>
+            </button>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Global Bureaus -->
+    <section id="bureaus" class="section-block" aria-labelledby="bureausHeading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="bureausHeading" class="section-title">Our bureaus &amp; quirks</h2>
+        </div>
+        <div id="aboutBureausGrid" class="bureaus-grid"></div>
+      </div>
+    </section>
+
+    <!-- Masthead -->
+    <section id="masthead" class="section-block section-topics" aria-labelledby="mastheadHeading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="mastheadHeading" class="section-title">Meet the masthead</h2>
+        </div>
+        <div id="aboutMastheadGrid" class="masthead-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand-col">
+          <a href="index.html" class="footer-mark-link" aria-label="Meridian Home">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+              <circle cx="16" cy="16" r="15" fill="#E03C26" />
+              <circle cx="16" cy="16" r="9.5" fill="#FFFFFF" />
+              <circle cx="16" cy="16" r="5" fill="#E03C26" />
+            </svg>
+          </a>
+          <p class="footer-legal-entity">
+            Meridian Independent Press<br />
+            Newsroom Bureau · Global Digital Edition<br />
+            Updated continuously · All stories fictionalized
+          </p>
+          <h3 class="footer-tagline">Report clearly, read everywhere.</h3>
+          <p class="footer-desc">
+            Meridian brings together daily journalism, investigative dossiers, and specialized desk briefings in a distraction-free editorial format.
+          </p>
+        </div>
+
+        <div class="footer-links-grid">
+          <div class="footer-col">
+            <h3>Sections</h3>
+            <ul>
+              <li><a href="index.html">Daily Editions</a></li>
+              <li><a href="world.html">World</a></li>
+              <li><a href="tech-ai.html">Tech &amp; AI</a></li>
+              <li><a href="markets.html">Markets</a></li>
+              <li><a href="climate.html">Climate</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Newsroom</h3>
+            <ul>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="#bureaus">Bureaus &amp; Desks</a></li>
+              <li><a href="#masthead">Masthead</a></li>
+              <li><a href="#trivia">Newsroom Trivia</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Resources</h3>
+            <ul>
+              <li><a href="index.html#topicsHeading">Topic Directory</a></li>
+              <li><a href="index.html#exploreSection">Archive Index</a></li>
+              <li><a href="#charter">Editorial Charter</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-legal-links">
+          <a href="about.html">About Meridian</a>
+          <a href="#charter">Editorial Ethics</a>
+          <a href="index.html">Read Editions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

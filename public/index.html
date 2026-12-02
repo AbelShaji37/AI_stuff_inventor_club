@@ -17,7 +17,7 @@
   </script>
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
+<body data-page="read">
   <!-- Sticky Top Navigation Bar (No Sign-in / Sign-up) -->
   <header class="site-header">
     <div class="header-inner">
@@ -30,13 +30,13 @@
           </svg>
         </button>
 
-        <a href="#top" class="brand-logo" id="brandResetLink" aria-label="Meridian News Home">
+        <a href="index.html" class="brand-logo" aria-label="Meridian News Home">
           <span class="brand-mark" aria-hidden="true">
             <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
-              <circle cx="16" cy="16" r="15" fill="#F3563F" />
+              <circle cx="16" cy="16" r="15" fill="#E03C26" />
               <circle cx="16" cy="16" r="9.5" fill="#FFFFFF" />
-              <circle cx="16" cy="16" r="5" fill="#F3563F" />
-              <path d="M16 1 A15 15 0 0 1 31 16 L24 16 A8 8 0 0 0 16 8 Z" fill="#FF846F" opacity="0.55" />
+              <circle cx="16" cy="16" r="5" fill="#E03C26" />
+              <path d="M16 1 A15 15 0 0 1 31 16 L24 16 A8 8 0 0 0 16 8 Z" fill="#FF846F" opacity="0.6" />
             </svg>
           </span>
           <span class="brand-wordmark">meridian</span>
@@ -65,11 +65,12 @@
 
       <div class="header-right">
         <nav class="main-nav" aria-label="Primary sections">
-          <button type="button" class="nav-link active" data-topic-shortcut="All">Read</button>
-          <button type="button" class="nav-link" data-topic-shortcut="World">World</button>
-          <button type="button" class="nav-link" data-topic-shortcut="Technology">Tech &amp; AI</button>
-          <button type="button" class="nav-link" data-topic-shortcut="Markets">Markets</button>
-          <button type="button" class="nav-link" data-topic-shortcut="Climate">Climate</button>
+          <a href="index.html" class="nav-link active" aria-current="page">Read</a>
+          <a href="world.html" class="nav-link">World</a>
+          <a href="tech-ai.html" class="nav-link">Tech &amp; AI</a>
+          <a href="markets.html" class="nav-link">Markets</a>
+          <a href="climate.html" class="nav-link">Climate</a>
+          <a href="about.html" class="nav-link">About Us</a>
         </nav>
 
         <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">
@@ -87,26 +88,24 @@
 
     <!-- Compact / Mobile Drawer -->
     <div id="mobileDrawer" class="mobile-drawer hidden" aria-label="Mobile navigation">
-      <button type="button" class="mobile-nav-item" data-topic-shortcut="All">All News Editions</button>
-      <button type="button" class="mobile-nav-item" data-topic-shortcut="World">World</button>
-      <button type="button" class="mobile-nav-item" data-topic-shortcut="Technology">Tech &amp; AI</button>
-      <button type="button" class="mobile-nav-item" data-topic-shortcut="Markets">Markets</button>
-      <button type="button" class="mobile-nav-item" data-topic-shortcut="Climate">Climate</button>
-      <button type="button" class="mobile-nav-item" data-topic-shortcut="Science">Science</button>
+      <a href="index.html" class="mobile-nav-item active" aria-current="page">All News Editions</a>
+      <a href="world.html" class="mobile-nav-item">World</a>
+      <a href="tech-ai.html" class="mobile-nav-item">Tech &amp; AI</a>
+      <a href="markets.html" class="mobile-nav-item">Markets</a>
+      <a href="climate.html" class="mobile-nav-item">Climate</a>
+      <a href="about.html" class="mobile-nav-item">About Us</a>
     </div>
   </header>
 
   <main id="top">
-    <!-- Lavender-to-Canvas Gradient Hero -->
+    <!-- Hero -->
     <section class="hero-section">
       <div class="container">
         <div class="hero-top-row">
           <nav class="breadcrumbs" aria-label="Breadcrumb">
-            <a href="#top" data-topic-shortcut="All">Home</a>
+            <a href="index.html">Home</a>
             <span class="crumb-sep" aria-hidden="true">/</span>
-            <a href="#exploreSection" data-topic-shortcut="All">Read</a>
-            <span class="crumb-sep" aria-hidden="true">/</span>
-            <a href="#exploreSection" data-topic-shortcut="All">News</a>
+            <a href="#exploreSection">Read</a>
             <span class="crumb-sep" aria-hidden="true">/</span>
             <span class="crumb-current" id="heroBreadcrumbCurrent">Daily editions</span>
           </nav>
@@ -124,7 +123,7 @@
         <div class="hero-main-row">
           <div class="hero-copy">
             <h1 class="hero-title" id="heroTitle">Daily news editions</h1>
-            <p class="hero-subtitle">
+            <p class="hero-subtitle" id="heroSubtitle">
               Explore the latest breaking dispatches, deep-dive investigations, and daily desk editions – curated from global bureaus and ready to read in full.
             </p>
           </div>
@@ -136,19 +135,23 @@
                 <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
               </svg>
             </span>
-            <span><strong id="heroStoryCount">66</strong> Stories</span>
+            <span><strong id="heroStoryCount">77</strong> Stories</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Section 1: Trending Now Carousel -->
+    <!-- Section 1: Auto-Rotating Trending Now Carousel -->
     <section class="section-block" aria-labelledby="trendingHeading">
       <div class="container">
         <div class="section-header">
           <h2 id="trendingHeading" class="section-title">Trending now</h2>
           <div class="carousel-controls">
-            <button class="carousel-btn" type="button" data-carousel-prev="trendingCarousel" aria-label="Previous trending stories" disabled>
+            <button id="trendingAutoBtn" class="carousel-auto-btn" type="button" aria-pressed="true" aria-label="Toggle auto-rotate for trending stories">
+              <span class="auto-dot" aria-hidden="true"></span>
+              <span class="auto-label">Auto-rotating</span>
+            </button>
+            <button class="carousel-btn" type="button" data-carousel-prev="trendingCarousel" aria-label="Previous trending stories">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                 <polyline points="15 18 9 12 15 6" />
               </svg>
@@ -229,7 +232,7 @@
       </div>
     </section>
 
-    <!-- Section 5: Top Desk & Journalist Picks (6 bordered cards) -->
+    <!-- Section 5: Top Desk & Journalist Picks -->
     <section class="section-block" aria-labelledby="desksHeading">
       <div class="container">
         <div class="section-header">
@@ -275,16 +278,16 @@
     </section>
   </main>
 
-  <!-- Crisp Footer (No Auth Links) -->
+  <!-- Footer -->
   <footer class="site-footer">
     <div class="container">
       <div class="footer-top">
         <div class="footer-brand-col">
-          <a href="#top" class="footer-mark-link" aria-label="Meridian Home">
+          <a href="index.html" class="footer-mark-link" aria-label="Meridian Home">
             <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
-              <circle cx="16" cy="16" r="15" fill="#F3563F" />
+              <circle cx="16" cy="16" r="15" fill="#E03C26" />
               <circle cx="16" cy="16" r="9.5" fill="#FFFFFF" />
-              <circle cx="16" cy="16" r="5" fill="#F3563F" />
+              <circle cx="16" cy="16" r="5" fill="#E03C26" />
             </svg>
           </a>
           <p class="footer-legal-entity">
@@ -300,21 +303,22 @@
 
         <div class="footer-links-grid">
           <div class="footer-col">
-            <h3>Newsroom</h3>
+            <h3>Sections</h3>
             <ul>
-              <li><a href="#top">About Meridian</a></li>
-              <li><a href="#desksHeading">Bureaus &amp; Desks</a></li>
-              <li><a href="#exploreSection">Corrections Log</a></li>
-              <li><a href="#exploreSection">Editorial Standards</a></li>
-              <li><a href="#topicsHeading">News Tips</a></li>
+              <li><a href="index.html">Daily Editions</a></li>
+              <li><a href="world.html">World</a></li>
+              <li><a href="tech-ai.html">Tech &amp; AI</a></li>
+              <li><a href="markets.html">Markets</a></li>
+              <li><a href="climate.html">Climate</a></li>
             </ul>
           </div>
 
           <div class="footer-col">
-            <h3>Formats</h3>
+            <h3>Newsroom</h3>
             <ul>
-              <li><a href="#trendingHeading">Daily Editions</a></li>
-              <li><a href="#topPicksHeading">Investigative</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="about.html#bureaus">Bureaus &amp; Desks</a></li>
+              <li><a href="about.html#masthead">Masthead</a></li>
               <li><a href="#formatsHeading" data-format-link="newsletter">Morning Briefing</a></li>
               <li><a href="#formatsHeading" data-format-link="audio">Audio Dispatches</a></li>
             </ul>
@@ -325,7 +329,7 @@
             <ul>
               <li><a href="#topicsHeading">Topic Directory</a></li>
               <li><a href="#exploreSection">Archive Index</a></li>
-              <li><a href="#top">RSS Feeds</a></li>
+              <li><a href="about.html#trivia">Newsroom Trivia</a></li>
             </ul>
           </div>
         </div>
@@ -333,12 +337,10 @@
 
       <div class="footer-bottom">
         <div class="footer-legal-links">
-          <a href="#top">Terms</a>
-          <a href="#top">Privacy</a>
-          <a href="#top">Editorial Ethics</a>
-          <a href="#top">Corrections</a>
-          <a href="#top">Accessibility</a>
-          <a href="#top">Open Press Charter</a>
+          <a href="about.html">About Meridian</a>
+          <a href="about.html#charter">Editorial Ethics</a>
+          <a href="#exploreSection">Archive</a>
+          <a href="#topicsHeading">Topics</a>
         </div>
 
         <div class="footer-socials" aria-label="Social links">

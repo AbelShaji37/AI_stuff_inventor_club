@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Markets &amp; Global Economy | Meridian News</title>
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('meridian-theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (saved === 'dark' || (!saved && prefersDark)) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="markets">
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-left">
+        <button id="mobileMenuBtn" class="mobile-menu-btn" type="button" aria-label="Open navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+
+        <a href="index.html" class="brand-logo" aria-label="Meridian News Home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
+              <circle cx="16" cy="16" r="15" fill="#E03C26" />
+              <circle cx="16" cy="16" r="9.5" fill="#FFFFFF" />
+              <circle cx="16" cy="16" r="5" fill="#E03C26" />
+              <path d="M16 1 A15 15 0 0 1 31 16 L24 16 A8 8 0 0 0 16 8 Z" fill="#FF846F" opacity="0.6" />
+            </svg>
+          </span>
+          <span class="brand-wordmark">meridian</span>
+        </a>
+
+        <div class="search-box" role="search">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8" />
+            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+          </svg>
+          <input id="searchInput" type="search" placeholder="Search Markets &amp; Trade stories" aria-label="Search Markets and Trade stories" autocomplete="off" />
+          <button id="clearSearchBtn" class="clear-search-btn hidden" type="button" aria-label="Clear search">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="header-right">
+        <nav class="main-nav" aria-label="Primary sections">
+          <a href="index.html" class="nav-link">Read</a>
+          <a href="world.html" class="nav-link">World</a>
+          <a href="tech-ai.html" class="nav-link">Tech &amp; AI</a>
+          <a href="markets.html" class="nav-link active" aria-current="page">Markets</a>
+          <a href="climate.html" class="nav-link">Climate</a>
+          <a href="about.html" class="nav-link">About Us</a>
+        </nav>
+
+        <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">
+          <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+          <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+          <span class="theme-label">Dark</span>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileDrawer" class="mobile-drawer hidden" aria-label="Mobile navigation">
+      <a href="index.html" class="mobile-nav-item">All News Editions</a>
+      <a href="world.html" class="mobile-nav-item">World</a>
+      <a href="tech-ai.html" class="mobile-nav-item">Tech &amp; AI</a>
+      <a href="markets.html" class="mobile-nav-item active" aria-current="page">Markets</a>
+      <a href="climate.html" class="mobile-nav-item">Climate</a>
+      <a href="about.html" class="mobile-nav-item">About Us</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-top-row">
+          <nav class="breadcrumbs" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <span class="crumb-sep" aria-hidden="true">/</span>
+            <a href="index.html">Read</a>
+            <span class="crumb-sep" aria-hidden="true">/</span>
+            <span class="crumb-current" id="heroBreadcrumbCurrent">Markets</span>
+          </nav>
+
+          <div class="edition-pill" title="Edition &amp; Date">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" />
+              <line x1="2" y1="12" x2="22" y2="12" />
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+            </svg>
+            <span>Capital Markets Desk · Nov 25, 2026</span>
+          </div>
+        </div>
+
+        <div class="hero-main-row">
+          <div class="hero-copy">
+            <h1 class="hero-title" id="heroTitle">Markets &amp; Global Economy</h1>
+            <p class="hero-subtitle" id="heroSubtitle">
+              Clearinghouse trials, sovereign water investments, industrial supply chains, and municipal capital flows.
+            </p>
+          </div>
+
+          <div class="hero-stat-badge" aria-live="polite">
+            <span class="hero-stat-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+              </svg>
+            </span>
+            <span><strong id="heroStoryCount">0</strong> Stories</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="trendingHeading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="trendingHeading" class="section-title">Trending in Markets</h2>
+          <div class="carousel-controls">
+            <button id="trendingAutoBtn" class="carousel-auto-btn" type="button" aria-pressed="true" aria-label="Toggle auto-rotate for trending stories">
+              <span class="auto-dot" aria-hidden="true"></span>
+              <span class="auto-label">Auto-rotating</span>
+            </button>
+            <button class="carousel-btn" type="button" data-carousel-prev="trendingCarousel" aria-label="Previous trending stories">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="15 18 9 12 15 6" />
+              </svg>
+            </button>
+            <button class="carousel-btn" type="button" data-carousel-next="trendingCarousel" aria-label="Next trending stories">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="9 18 15 12 9 6" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="carousel-wrapper">
+          <div id="trendingCarousel" class="cards-carousel"></div>
+          <div class="carousel-fade-right" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="exploreSection" class="section-block" aria-labelledby="exploreHeading">
+      <div class="container">
+        <div class="section-header explore-header">
+          <div class="explore-title-wrap">
+            <h2 id="exploreHeading" class="section-title">Markets &amp; economy coverage</h2>
+            <div id="activeFilterBar" class="active-filter-bar hidden">
+              <span id="activeFilterLabel" class="active-filter-chip"></span>
+              <button id="resetFiltersBtn" type="button" class="reset-filter-btn">Show all</button>
+            </div>
+          </div>
+          <span id="exploreResultMeta" class="explore-result-meta"></span>
+        </div>
+
+        <div id="sectionSubtopics" class="section-subtopics" aria-label="Filter Markets stories by subtopic"></div>
+
+        <div id="exploreGrid" class="explore-grid"></div>
+        <div id="emptyState" class="empty-state hidden">
+          <p class="empty-title">No matching Markets stories found.</p>
+          <p class="empty-subtitle">Try clearing your search or choosing another subtopic above.</p>
+          <button id="emptyResetBtn" type="button" class="reset-filter-btn">Reset filters</button>
+        </div>
+
+        <nav id="pagination" class="pagination" aria-label="Markets stories pagination"></nav>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="desksHeading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="desksHeading" class="section-title">Top desk &amp; journalist picks</h2>
+        </div>
+        <div id="desksGrid" class="desks-grid"></div>
+      </div>
+    </section>
+
+    <section class="section-block section-topics" aria-labelledby="topicsHeading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="topicsHeading" class="section-title">Explore more topics</h2>
+        </div>
+        <div id="topicsCloud" class="topics-cloud"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand-col">
+          <a href="index.html" class="footer-mark-link" aria-label="Meridian Home">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+              <circle cx="16" cy="16" r="15" fill="#E03C26" />
+              <circle cx="16" cy="16" r="9.5" fill="#FFFFFF" />
+              <circle cx="16" cy="16" r="5" fill="#E03C26" />
+            </svg>
+          </a>
+          <p class="footer-legal-entity">
+            Meridian Independent Press<br />
+            Newsroom Bureau · Global Digital Edition<br />
+            Updated continuously · All stories fictionalized
+          </p>
+          <h3 class="footer-tagline">Report clearly, read everywhere.</h3>
+          <p class="footer-desc">
+            Meridian brings together daily journalism, investigative dossiers, and specialized desk briefings in a distraction-free editorial format.
+          </p>
+        </div>
+
+        <div class="footer-links-grid">
+          <div class="footer-col">
+            <h3>Sections</h3>
+            <ul>
+              <li><a href="index.html">Daily Editions</a></li>
+              <li><a href="world.html">World</a></li>
+              <li><a href="tech-ai.html">Tech &amp; AI</a></li>
+              <li><a href="markets.html">Markets</a></li>
+              <li><a href="climate.html">Climate</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Newsroom</h3>
+            <ul>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="about.html#bureaus">Bureaus &amp; Desks</a></li>
+              <li><a href="about.html#masthead">Masthead</a></li>
+              <li><a href="about.html#trivia">Newsroom Trivia</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Resources</h3>
+            <ul>
+              <li><a href="#topicsHeading">Topic Directory</a></li>
+              <li><a href="#exploreSection">Archive Index</a></li>
+              <li><a href="about.html#charter">Editorial Charter</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-legal-links">
+          <a href="about.html">About Meridian</a>
+          <a href="about.html#charter">Editorial Ethics</a>
+          <a href="#exploreSection">Archive</a>
+          <a href="#topicsHeading">Topics</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div id="articleModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modalHeadline">
+    <div class="modal-dialog">
+      <button id="closeArticleModal" class="modal-close-btn" type="button" aria-label="Close article">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+      <div class="modal-article-layout">
+        <div id="modalCoverSlot" class="modal-cover-slot"></div>
+        <div class="modal-article-body">
+          <div class="modal-meta-top">
+            <span id="modalTopicPill" class="modal-topic-pill"></span>
+            <span id="modalDate" class="modal-date"></span>
+            <span id="modalReadTime" class="modal-read-time"></span>
+          </div>
+          <h2 id="modalHeadline" class="modal-headline"></h2>
+          <p id="modalByline" class="modal-byline"></p>
+          <div id="modalContent" class="modal-story-copy"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

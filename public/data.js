@@ -75,25 +75,25 @@ window.MERIDIAN_DATA = (function () {
   ];
 
   const COVER_THEMES = {
-    World: { bg: '#13294B', accent: '#60A5FA', soft: '#DBEAFE', motif: 'globe' },
-    Politics: { bg: '#311B47', accent: '#C084FC', soft: '#F3E8FF', motif: 'columns' },
-    Technology: { bg: '#0F172A', accent: '#38BDF8', soft: '#E0F2FE', motif: 'circuit' },
-    'AI & Science': { bg: '#1E1B4B', accent: '#818CF8', soft: '#E0E7FF', motif: 'orbit' },
-    Markets: { bg: '#142E24', accent: '#34D399', soft: '#D1FAE5', motif: 'chart' },
-    Climate: { bg: '#064E3B', accent: '#6EE7B7', soft: '#ECFDF5', motif: 'wave' },
-    Energy: { bg: '#451A03', accent: '#FBBF24', soft: '#FEF3C7', motif: 'grid' },
-    Health: { bg: '#3B0764', accent: '#F472B6', soft: '#FCE7F3', motif: 'pulse' },
-    Culture: { bg: '#4C0519', accent: '#FB7185', soft: '#FFE4E6', motif: 'arch' },
-    Media: { bg: '#1F2937', accent: '#F87171', soft: '#FEE2E2', motif: 'bars' },
-    Cities: { bg: '#0F3B3E', accent: '#2DD4BF', soft: '#CCFBF1', motif: 'skyline' },
-    Defense: { bg: '#1C1917', accent: '#A8A29E', soft: '#F5F5F4', motif: 'radar' },
-    Space: { bg: '#090D24', accent: '#A78BFA', soft: '#EDE9FE', motif: 'orbit' },
-    Sports: { bg: '#3F1D0B', accent: '#FB923C', soft: '#FFEDD5', motif: 'track' },
-    Education: { bg: '#1E3A5F', accent: '#93C5FD', soft: '#EFF6FF', motif: 'arch' },
-    Law: { bg: '#27272A', accent: '#E4E4E7', soft: '#F4F4F5', motif: 'columns' },
-    Cybersecurity: { bg: '#0A192F', accent: '#22D3EE', soft: '#CFFAFE', motif: 'circuit' },
-    Trade: { bg: '#2C1810', accent: '#F59E0B', soft: '#FEF3C7', motif: 'chart' },
-    Opinion: { bg: '#FFFFFF', accent: '#F3563F', soft: '#F4F4F5', motif: 'editorial', lightPaper: true }
+    World: { bg: '#0E2240', accent: '#60A5FA', soft: '#EFF6FF', motif: 'globe' },
+    Politics: { bg: '#26123B', accent: '#D8B4FE', soft: '#FAF5FF', motif: 'columns' },
+    Technology: { bg: '#091124', accent: '#38BDF8', soft: '#F0F9FF', motif: 'circuit' },
+    'AI & Science': { bg: '#171440', accent: '#A5B4FC', soft: '#EEF2FF', motif: 'orbit' },
+    Markets: { bg: '#0C261D', accent: '#34D399', soft: '#ECFDF5', motif: 'chart' },
+    Climate: { bg: '#053B2C', accent: '#6EE7B7', soft: '#ECFDF5', motif: 'wave' },
+    Energy: { bg: '#381502', accent: '#FBBF24', soft: '#FFFBEB', motif: 'grid' },
+    Health: { bg: '#310554', accent: '#F472B6', soft: '#FDF2F8', motif: 'pulse' },
+    Culture: { bg: '#3F0415', accent: '#FDA4AF', soft: '#FFF1F2', motif: 'arch' },
+    Media: { bg: '#111827', accent: '#FCA5A5', soft: '#FEF2F2', motif: 'bars' },
+    Cities: { bg: '#0B2F32', accent: '#2DD4BF', soft: '#F0FDFA', motif: 'skyline' },
+    Defense: { bg: '#141210', accent: '#D6D3D1', soft: '#FAFAF9', motif: 'radar' },
+    Space: { bg: '#06091B', accent: '#C4B5FD', soft: '#F5F3FF', motif: 'orbit' },
+    Sports: { bg: '#331506', accent: '#FDBA74', soft: '#FFF7ED', motif: 'track' },
+    Education: { bg: '#142B47', accent: '#93C5FD', soft: '#EFF6FF', motif: 'arch' },
+    Law: { bg: '#18181B', accent: '#F4F4F5', soft: '#FAFAFA', motif: 'columns' },
+    Cybersecurity: { bg: '#071326', accent: '#22D3EE', soft: '#ECFEFF', motif: 'circuit' },
+    Trade: { bg: '#24120B', accent: '#FBBF24', soft: '#FFFBEB', motif: 'chart' },
+    Opinion: { bg: '#FFFFFF', accent: '#C92C17', soft: '#1F2937', motif: 'editorial', lightPaper: true }
   };
 
   // Curated, completely fictionalized news catalog
@@ -343,7 +343,18 @@ window.MERIDIAN_DATA = (function () {
     ['Consumer Watchdogs Audit Subscription Cancellation Friction', 'Law', 'Legal Affairs', 'Clara Vance'],
     ['AI Protein Folding Speeds Enzyme Design for Plastic Recycling', 'AI & Science', 'Silicon & AI Desk', 'Priya Nair'],
     ['Night Markets Boost Downtown Foot Traffic Across Four Cities', 'Culture', 'Culture & Arts', 'Tessa Morales'],
-    ['Supply Chain Diversifiers Turn to Regional Textile Corridors', 'Trade', 'Capital Markets Desk', 'Devon Alverez']
+    ['Supply Chain Diversifiers Turn to Regional Textile Corridors', 'Trade', 'Capital Markets Desk', 'Devon Alverez'],
+    ['Trans-Andean Fiber Tunnel Connects Pacific and Atlantic Grids', 'World', 'Global Bureau', 'Caleb Osei'],
+    ['Nordic Ferries Standardize Shore-Power Battery Swapping', 'World', 'Global Bureau', 'Sander Van Dijk'],
+    ['Mediterranean Ports Expand Joint Search-and-Weather Corridors', 'World', 'Global Bureau', 'Nadia Korhonen'],
+    ['East African Rail Standardizes Cross-Border Electronic Manifests', 'World', 'Global Bureau', 'Caleb Osei'],
+    ['Municipal Bond Auctions Draw Record Retail Green-Grid Buyers', 'Markets', 'Capital Markets Desk', 'Devon Alverez'],
+    ['Commodity Exchanges Launch Traceable Recycled Aluminum Contracts', 'Markets', 'Capital Markets Desk', 'Mei-Ling Zhou'],
+    ['Mid-Cap Robotics Suppliers Outpace Mega-Cap Index in Q4', 'Markets', 'Capital Markets Desk', 'Devon Alverez'],
+    ['Local Language Models Run Full Civic Translation on Edge Nodes', 'AI & Science', 'Silicon & AI Desk', 'Priya Nair'],
+    ['Open Hardware Benchmarks Bring Transparency to Inference Watts', 'Technology', 'Silicon & AI Desk', 'Priya Nair'],
+    ['Peatland Rewetting Projects Cut Regional Flood Peaks by a Third', 'Climate', 'Climate Ledger', 'Hannah Sato'],
+    ['District Heat Pumps Replace Coal Boilers Across Twelve Towns', 'Climate', 'Energy & Climate Desk', 'Maren Lindqvist']
   ];
 
   const MONTHS = ['Nov 14, 2026', 'Nov 13, 2026', 'Nov 12, 2026', 'Nov 11, 2026', 'Nov 10, 2026', 'Nov 9, 2026', 'Nov 8, 2026', 'Nov 7, 2026'];
@@ -399,55 +410,55 @@ window.MERIDIAN_DATA = (function () {
   }
 
   function renderMotif(motif, accent, soft, isLight) {
-    var strokeOpacity = isLight ? '0.28' : '0.32';
+    var strokeOpacity = isLight ? '0.35' : '0.4';
     switch (motif) {
       case 'globe':
         return (
-          '<circle cx="114" cy="110" r="44" fill="none" stroke="' + accent + '" stroke-width="2" opacity="0.55"/>' +
-          '<ellipse cx="114" cy="110" rx="22" ry="44" fill="none" stroke="' + soft + '" stroke-width="1.5" opacity="' + strokeOpacity + '"/>' +
-          '<line x1="70" y1="110" x2="158" y2="110" stroke="' + soft + '" stroke-width="1.5" opacity="' + strokeOpacity + '"/>'
+          '<circle cx="114" cy="72" r="28" fill="none" stroke="' + accent + '" stroke-width="2" opacity="0.65"/>' +
+          '<ellipse cx="114" cy="72" rx="14" ry="28" fill="none" stroke="' + soft + '" stroke-width="1.5" opacity="' + strokeOpacity + '"/>' +
+          '<line x1="86" y1="72" x2="142" y2="72" stroke="' + soft + '" stroke-width="1.5" opacity="' + strokeOpacity + '"/>'
         );
       case 'chart':
         return (
-          '<polyline points="20,145 48,125 76,132 104,96 134,104 150,74" fill="none" stroke="' + accent + '" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>' +
-          '<circle cx="150" cy="74" r="5" fill="' + soft + '"/>'
+          '<polyline points="18,92 44,78 70,84 96,58 122,64 138,44" fill="none" stroke="' + accent + '" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>' +
+          '<circle cx="138" cy="44" r="4.5" fill="' + soft + '"/>'
         );
       case 'orbit':
         return (
-          '<circle cx="112" cy="108" r="14" fill="' + accent + '" opacity="0.85"/>' +
-          '<ellipse cx="112" cy="108" rx="46" ry="18" transform="rotate(-24 112 108)" fill="none" stroke="' + soft + '" stroke-width="1.8" opacity="0.55"/>' +
-          '<circle cx="72" cy="126" r="4" fill="' + soft + '"/>'
+          '<circle cx="112" cy="70" r="11" fill="' + accent + '" opacity="0.9"/>' +
+          '<ellipse cx="112" cy="70" rx="34" ry="13" transform="rotate(-20 112 70)" fill="none" stroke="' + soft + '" stroke-width="1.8" opacity="0.6"/>' +
+          '<circle cx="82" cy="82" r="3.5" fill="' + soft + '"/>'
         );
       case 'skyline':
         return (
-          '<rect x="20" y="106" width="22" height="44" rx="2" fill="' + accent + '" opacity="0.35"/>' +
-          '<rect x="48" y="84" width="26" height="66" rx="2" fill="' + accent + '" opacity="0.55"/>' +
-          '<rect x="80" y="96" width="24" height="54" rx="2" fill="' + soft + '" opacity="0.32"/>' +
-          '<rect x="110" y="72" width="28" height="78" rx="2" fill="' + accent + '" opacity="0.7"/>'
+          '<rect x="20" y="68" width="18" height="28" rx="2" fill="' + accent + '" opacity="0.45"/>' +
+          '<rect x="44" y="54" width="22" height="42" rx="2" fill="' + accent + '" opacity="0.65"/>' +
+          '<rect x="72" y="62" width="20" height="34" rx="2" fill="' + soft + '" opacity="0.4"/>' +
+          '<rect x="98" y="46" width="24" height="50" rx="2" fill="' + accent + '" opacity="0.8"/>'
         );
       case 'wave':
         return (
-          '<path d="M0 120 Q40 94 80 120 T160 120 L160 160 L0 160 Z" fill="' + accent + '" opacity="0.28"/>' +
-          '<path d="M0 134 Q42 110 84 134 T160 134" fill="none" stroke="' + soft + '" stroke-width="2" opacity="0.6"/>'
+          '<path d="M0 78 Q38 56 76 78 T152 78 L152 100 L0 100 Z" fill="' + accent + '" opacity="0.32"/>' +
+          '<path d="M0 88 Q38 68 76 88 T152 88" fill="none" stroke="' + soft + '" stroke-width="2" opacity="0.65"/>'
         );
       case 'circuit':
         return (
-          '<path d="M24 90 H74 L92 108 H136" fill="none" stroke="' + accent + '" stroke-width="2.2" opacity="0.65"/>' +
-          '<path d="M24 126 H64 L82 142 H128" fill="none" stroke="' + soft + '" stroke-width="1.8" opacity="0.35"/>' +
-          '<circle cx="136" cy="108" r="5" fill="' + accent + '"/>' +
-          '<circle cx="128" cy="142" r="4" fill="' + soft + '"/>'
+          '<path d="M18 58 H66 L82 72 H132" fill="none" stroke="' + accent + '" stroke-width="2.2" opacity="0.75"/>' +
+          '<path d="M18 82 H58 L74 94 H122" fill="none" stroke="' + soft + '" stroke-width="1.8" opacity="0.45"/>' +
+          '<circle cx="132" cy="72" r="4.5" fill="' + accent + '"/>' +
+          '<circle cx="122" cy="94" r="3.5" fill="' + soft + '"/>'
         );
       case 'editorial':
         return (
-          '<rect x="16" y="68" width="128" height="4" rx="2" fill="#18181B" opacity="0.8"/>' +
-          '<rect x="16" y="80" width="94" height="4" rx="2" fill="#F3563F" opacity="0.9"/>' +
-          '<rect x="16" y="138" width="128" height="1" fill="#D4D4D8"/>'
+          '<rect x="14" y="54" width="124" height="4" rx="2" fill="#09090B" opacity="0.85"/>' +
+          '<rect x="14" y="66" width="88" height="4" rx="2" fill="#C92C17" opacity="0.95"/>' +
+          '<rect x="14" y="88" width="124" height="1" fill="#9CA3AF"/>'
         );
       default:
         return (
-          '<circle cx="126" cy="96" r="38" fill="' + accent + '" opacity="0.22"/>' +
-          '<rect x="18" y="124" width="68" height="5" rx="2.5" fill="' + accent + '" opacity="0.7"/>' +
-          '<rect x="18" y="135" width="44" height="4" rx="2" fill="' + soft + '" opacity="0.45"/>'
+          '<circle cx="120" cy="68" r="26" fill="' + accent + '" opacity="0.28"/>' +
+          '<rect x="16" y="70" width="60" height="4.5" rx="2.25" fill="' + accent + '" opacity="0.8"/>' +
+          '<rect x="16" y="81" width="40" height="3.5" rx="1.75" fill="' + soft + '" opacity="0.55"/>'
         );
     }
   }
@@ -455,14 +466,17 @@ window.MERIDIAN_DATA = (function () {
   function createCoverSVG(story) {
     var theme = COVER_THEMES[story.topic] || COVER_THEMES.World;
     var isLight = Boolean(theme.lightPaper);
-    var titleColor = isLight ? '#18181B' : '#FFFFFF';
-    var subColor = isLight ? '#52525B' : theme.soft;
+    var titleColor = isLight ? '#09090B' : '#FFFFFF';
+    var subColor = isLight ? '#1F2937' : '#FFFFFF';
+    var pillBg = isLight ? '#FEE2E2' : 'rgba(5, 7, 12, 0.82)';
+    var pillText = isLight ? '#991B1B' : '#FFFFFF';
+    var scrimColor = isLight ? '#F8FAFC' : '#05070C';
     var lines = wrapLines(story.title, 18, 4);
-    var startY = 162 - lines.length * 14;
+    var startY = 172 - lines.length * 14.5;
 
     var tspans = lines
       .map(function (line, i) {
-        return '<tspan x="14" dy="' + (i === 0 ? 0 : 15) + '">' + escapeXml(line) + '</tspan>';
+        return '<tspan x="14" dy="' + (i === 0 ? 0 : 14.5) + '">' + escapeXml(line) + '</tspan>';
       })
       .join('');
 
@@ -471,21 +485,27 @@ window.MERIDIAN_DATA = (function () {
       '<defs>' +
       '<linearGradient id="g-' + story.id + '" x1="0" y1="0" x2="1" y2="1">' +
       '<stop offset="0%" stop-color="' + theme.bg + '"/>' +
-      '<stop offset="100%" stop-color="' + (isLight ? '#F8FAFC' : '#090B12') + '"/>' +
+      '<stop offset="100%" stop-color="' + (isLight ? '#F1F5F9' : '#05070C') + '"/>' +
+      '</linearGradient>' +
+      '<linearGradient id="s-' + story.id + '" x1="0" y1="0" x2="0" y2="1">' +
+      '<stop offset="0%" stop-color="' + scrimColor + '" stop-opacity="0"/>' +
+      '<stop offset="35%" stop-color="' + scrimColor + '" stop-opacity="0.72"/>' +
+      '<stop offset="100%" stop-color="' + scrimColor + '" stop-opacity="0.94"/>' +
       '</linearGradient>' +
       '</defs>' +
       '<rect width="152" height="212" fill="url(#g-' + story.id + ')"/>' +
-      '<rect x="14" y="14" width="68" height="16" rx="8" fill="' + theme.accent + '" opacity="' + (isLight ? '0.16' : '0.24') + '"/>' +
-      '<text x="22" y="25" font-family="Inter, system-ui, sans-serif" font-size="8" font-weight="700" letter-spacing="0.06em" fill="' + (isLight ? theme.accent : '#FFFFFF') + '">' +
+      renderMotif(theme.motif, theme.accent, theme.soft, isLight) +
+      '<rect x="0" y="92" width="152" height="120" fill="url(#s-' + story.id + ')"/>' +
+      '<rect x="14" y="14" width="76" height="17" rx="8.5" fill="' + pillBg + '" stroke="' + theme.accent + '" stroke-width="1"/>' +
+      '<text x="22" y="25.5" font-family="Inter, system-ui, sans-serif" font-size="8" font-weight="800" letter-spacing="0.05em" fill="' + pillText + '">' +
       escapeXml(story.topic.toUpperCase()) +
       '</text>' +
-      '<text x="138" y="25" text-anchor="end" font-family="Inter, system-ui, sans-serif" font-size="8" font-weight="600" fill="' + subColor + '" opacity="0.8">NO.' + story.issueNo + '</text>' +
-      renderMotif(theme.motif, theme.accent, theme.soft, isLight) +
+      '<text x="138" y="25.5" text-anchor="end" font-family="Inter, system-ui, sans-serif" font-size="8" font-weight="700" fill="' + subColor + '" opacity="0.95">NO.' + story.issueNo + '</text>' +
       '<text x="14" y="' + startY + '" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="800" fill="' + titleColor + '">' +
       tspans +
       '</text>' +
-      '<rect x="14" y="190" width="22" height="2.5" rx="1.25" fill="' + theme.accent + '"/>' +
-      '<text x="14" y="202" font-family="Inter, system-ui, sans-serif" font-size="7.5" font-weight="600" fill="' + subColor + '" opacity="0.88">MERIDIAN EDITION</text>' +
+      '<rect x="14" y="190" width="24" height="3" rx="1.5" fill="' + theme.accent + '"/>' +
+      '<text x="14" y="202" font-family="Inter, system-ui, sans-serif" font-size="7.5" font-weight="700" fill="' + subColor + '" opacity="0.95">MERIDIAN EDITION</text>' +
       '</svg>'
     );
   }
@@ -508,10 +528,159 @@ window.MERIDIAN_DATA = (function () {
     );
   }
 
+  const SECTION_PAGES = {
+    read: {
+      key: 'read',
+      title: 'Daily news editions',
+      breadcrumb: 'Daily editions',
+      subtitle:
+        'Explore the latest breaking dispatches, deep-dive investigations, and daily desk editions – curated from global bureaus and ready to read in full.',
+      topics: null,
+      trendingTitle: 'Trending now',
+      exploreTitle: 'Explore news stories'
+    },
+    world: {
+      key: 'world',
+      title: 'World & Global Affairs',
+      breadcrumb: 'World',
+      subtitle:
+        'Cross-border treaties, diplomatic summits, maritime corridors, and infrastructure reporting filed directly from Meridian international bureaus.',
+      topics: ['World', 'Politics', 'Defense', 'Trade'],
+      trendingTitle: 'Trending in World',
+      exploreTitle: 'World & global dispatches'
+    },
+    'tech-ai': {
+      key: 'tech-ai',
+      title: 'Tech, AI & Frontier Science',
+      breadcrumb: 'Tech & AI',
+      subtitle:
+        'Open-weight models, municipal fiber co-ops, orbital telemetry, and hardware security from our Silicon & AI Desk.',
+      topics: ['Technology', 'AI & Science', 'Cybersecurity', 'Space'],
+      trendingTitle: 'Trending in Tech & AI',
+      exploreTitle: 'Tech, AI & science stories'
+    },
+    markets: {
+      key: 'markets',
+      title: 'Markets & Global Economy',
+      breadcrumb: 'Markets',
+      subtitle:
+        'Clearinghouse trials, sovereign water investments, industrial supply chains, and municipal capital flows.',
+      topics: ['Markets', 'Trade', 'Energy', 'Law'],
+      trendingTitle: 'Trending in Markets',
+      exploreTitle: 'Markets & economy coverage'
+    },
+    climate: {
+      key: 'climate',
+      title: 'Climate, Energy & Cities',
+      breadcrumb: 'Climate',
+      subtitle:
+        'Grid-scale storage, reef resilience, heat-reflective streets, and clean transit projects reshaping cities worldwide.',
+      topics: ['Climate', 'Energy', 'Cities'],
+      trendingTitle: 'Trending in Climate',
+      exploreTitle: 'Climate & clean energy dispatches'
+    }
+  };
+
+  const ABOUT_DATA = {
+    stats: [
+      { value: '77', label: 'Active dispatches in the global edition' },
+      { value: '14', label: 'Time zones covered by overnight editors' },
+      { value: '4,812', label: 'Cups of cardamom coffee brewed per quarter' },
+      { value: '0', label: 'Paywalls, pop-up gates, or reader trackers' }
+    ],
+    bureaus: [
+      {
+        region: 'Europe · HQ',
+        name: 'Zurich & Geneva Bureau',
+        description:
+          'Founded in 2019 in a former bicycle repair workshop above a sourdough bakery. Coordinates cross-border grid, rail, and treaty reporting.'
+      },
+      {
+        region: 'Asia-Pacific',
+        name: 'Tokyo & Singapore Desk',
+        description:
+          'Covers subsea cables, semiconductor packaging, and coastal resilience. Holds morning editorial standups while riding the Yamanote Line.'
+      },
+      {
+        region: 'Africa',
+        name: 'Nairobi & Cape Town Hub',
+        description:
+          'Tracks regional freight corridors, microgrid startups, and community health clinics—and maintains the newsroom’s vintage shortwave radio wall.'
+      },
+      {
+        region: 'Americas',
+        name: 'Toronto & Boston Lab',
+        description:
+          'Home to our open-data verification team, public-records scrapers, and two retired municipal weather balloons hung in the stairwell.'
+      }
+    ],
+    masthead: [
+      {
+        id: 'maren',
+        name: 'Maren Lindqvist',
+        role: 'Energy & Grid Editor',
+        bio: 'Collects 1970s substation blueprints and commutes by folding cargo bike year-round.',
+        palette: ['#D97706', '#78350F'],
+        initials: 'ML'
+      },
+      {
+        id: 'priya',
+        name: 'Priya Nair',
+        role: 'Silicon & AI Lead',
+        bio: 'Once debugged an atmospheric sensor glider at 4,000 meters using a borrowed soldering iron.',
+        palette: ['#7C3AED', '#4C1D95'],
+        initials: 'PN'
+      },
+      {
+        id: 'devon',
+        name: 'Devon Alverez',
+        role: 'Capital Markets Watch',
+        bio: 'Refuses to read quarterly spreadsheets unless every cell border is high-contrast.',
+        palette: ['#059669', '#064E3B'],
+        initials: 'DA'
+      },
+      {
+        id: 'elena',
+        name: 'Elena Vance',
+        role: 'Investigations Desk',
+        bio: 'Keeps three mechanical typewriters under her desk in case the office Wi-Fi goes down.',
+        palette: ['#DB2777', '#831843'],
+        initials: 'EV'
+      },
+      {
+        id: 'hannah',
+        name: 'Hannah Sato',
+        role: 'Climate Ledger Reporter',
+        bio: 'Certified reef-survey diver, amateur sourdough baker, and keeper of the bureau rain gauge.',
+        palette: ['#0D9488', '#134E4A'],
+        initials: 'HS'
+      },
+      {
+        id: 'caleb',
+        name: 'Caleb Osei',
+        role: 'Global Bureau Chief',
+        bio: 'Holds the newsroom record for the fastest platform transfer at Brussels-Midi (92 seconds).',
+        palette: ['#2563EB', '#1E3A8A'],
+        initials: 'CO'
+      }
+    ],
+    randomFacts: [
+      'Meridian’s house style guide officially bans the phrase “game-changer” unless the article is reviewing an actual board game.',
+      'Our archive server is named “Barnaby” and sits next to a surprisingly resilient Boston fern in Zurich.',
+      'Every Friday at 15:00 UTC, reporters swap beats for two hours to catch blind spots in another desk’s coverage.',
+      'The coral-red target in Meridian’s logo was originally sketched on the back of a Swiss tram ticket in 2019.',
+      'A strict newsroom rule requires every story about a new bridge or ferry to include the exact travel time saved in minutes.',
+      'When two editors disagree on a headline, they settle it with a best-of-three table-tennis match in the mailroom.',
+      'Over 40% of our field interviews last autumn took place on regional trains, port tugboats, or municipal buses.'
+    ]
+  };
+
   return {
     TOPICS: TOPICS,
     DESKS: DESKS,
     STORIES: STORIES,
+    SECTION_PAGES: SECTION_PAGES,
+    ABOUT_DATA: ABOUT_DATA,
     createCoverSVG: createCoverSVG,
     createAvatarSVG: createAvatarSVG
   };
